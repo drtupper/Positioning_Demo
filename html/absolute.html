@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Positioning</title>
+    <link href="../css/absolute.css" rel="stylesheet" type="text/css" >
+</head>
+<style>    
+    .positioned{
+        position: relative;
+    }
+    .not_positioned{
+        position: static;
+
+    }
+    .absolute{
+        position:absolute;
+        bottom: 0px;
+        right: 0px;
+    }
+</style>
+<body>
+    <div class="positioned">
+        <p>positioned</p>
+        <div class="not_positioned">
+            <p>not positioned</p>
+            <div class="absolute">
+                <p>absolute position</p>
+            </div>
+        </div> 
+    </div>    
+</body>
+</html>
